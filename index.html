@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>PHONE CITY | মোবাইল শপ</title>
+<style>
+:root{--bg:#0b1220;--panel:#121d30;--panel2:#17243a;--ink:#f5f7fb;--muted:#aab6c9;--lime:#b8f36b;--line:#263650}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#0b1220ed;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:900;letter-spacing:1px;font-size:21px}.brand b{color:var(--lime)}.links{display:flex;gap:22px;color:var(--muted);font-size:14px}.links a:hover{color:var(--lime)}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--lime);color:#14200b;font-weight:800;padding:12px 18px;border-radius:12px;border:0;cursor:pointer}
+.hero{padding:72px 0 55px;background:radial-gradient(ellipse at 80% 15%,#29435c 0,transparent 38%),linear-gradient(135deg,#101c30,#0b1220 65%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:35px;align-items:center}.eyebrow{color:var(--lime);font-size:13px;font-weight:800;letter-spacing:2px}.hero h1{font-size:clamp(38px,6vw,66px);line-height:1.12;margin:15px 0}.hero h1 span{color:var(--lime)}.hero p{color:var(--muted);font-size:17px;line-height:1.8;max-width:580px}.hero-card{background:linear-gradient(145deg,#1b2c44,#111b2c);border:1px solid #31425c;border-radius:26px;padding:28px;min-height:270px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 24px 70px #0005}.phone-art{font-size:105px;text-align:center;filter:drop-shadow(0 18px 15px #0008)}.hero-card small{color:var(--lime);font-weight:800;letter-spacing:2px}
+section{padding:58px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:25px}.section-head h2{font-size:30px;margin:0}.section-head p{color:var(--muted);margin:7px 0 0}.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}.tools input,.tools select{background:var(--panel);border:1px solid var(--line);color:var(--ink);padding:12px 14px;border-radius:11px;font:inherit}.tools input{flex:1;min-width:190px}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.product{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.2s}.product:hover{transform:translateY(-4px);border-color:#789c54}.product .pic{height:175px;display:grid;place-items:center;background:linear-gradient(145deg,#1d3049,#142136);font-size:74px}.product-body{padding:17px}.tag{font-size:11px;color:var(--lime);font-weight:800;letter-spacing:1px}.product h3{margin:8px 0 5px;font-size:18px}.price{font-size:20px;font-weight:900;margin:10px 0 15px}.product .btn{width:100%;padding:10px}.empty{display:none;color:var(--muted);padding:20px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.feature{background:var(--panel);border:1px solid var(--line);padding:22px;border-radius:16px}.feature strong{display:block;margin:10px 0}.feature p{color:var(--muted);font-size:14px;line-height:1.7;margin:0}.icon{font-size:27px}
+.contact{background:linear-gradient(120deg,#172a3d,#101a2b);border:1px solid var(--line);border-radius:24px;padding:34px;display:flex;align-items:center;justify-content:space-between;gap:20px}.contact p{color:var(--muted);line-height:1.7}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){.links{display:none}.hero-grid{grid-template-columns:1fr}.hero{padding-top:48px}.products{grid-template-columns:repeat(2,1fr)}.features{grid-template-columns:1fr}.contact{display:block}.contact .btn{margin-top:10px}}
+@media(max-width:480px){.products{grid-template-columns:1fr}.product .pic{height:155px}.nav{height:64px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#">PHONE <b>CITY</b></a>
+  <nav class="links"><a href="#products">প্রোডাক্ট</a><a href="#why">আমাদের সম্পর্কে</a><a href="#contact">যোগাযোগ</a></nav>
+  <a class="btn" href="#contact">অর্ডার করুন</a>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+  <div><div class="eyebrow">SMART CHOICE • SMART PRICE</div>
+    <h1>আপনার পছন্দের<br><span>স্মার্টফোন</span> এক জায়গায়</h1>
+    <p>নতুন ফোন, প্রয়োজনীয় অ্যাক্সেসরিজ এবং বন্ধুত্বপূর্ণ সার্ভিস—সবকিছু পাবেন PHONE CITY-তে। পছন্দের পণ্য বেছে WhatsApp-এ অর্ডার করুন।</p>
+    <a class="btn" href="#products">প্রোডাক্ট দেখুন →</a>
+  </div>
+  <div class="hero-card"><small>WELCOME TO PHONE CITY</small><div class="phone-art">📱</div><div><b>Upgrade your everyday.</b><br><span style="color:var(--muted)">বিশ্বাসের সাথে কেনাকাটা করুন</span></div></div>
+</div></section>
+<section id="products"><div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">OUR COLLECTION</div><h2>জনপ্রিয় প্রোডাক্ট</h2><p>নিচের নমুনা প্রোডাক্ট ও দাম আপনার দোকানের তথ্য দিয়ে বদলে নিন।</p></div></div>
+  <div class="tools"><input id="search" type="search" placeholder="প্রোডাক্ট খুঁজুন..."><select id="category"><option value="all">সব ক্যাটাগরি</option><option value="phone">স্মার্টফোন</option><option value="accessory">অ্যাক্সেসরিজ</option></select></div>
+  <div class="products" id="productList">
+    <article class="product" data-category="phone" data-name="Samsung Galaxy A15"><div class="pic">📱</div><div class="product-body"><div class="tag">SMARTPHONE</div><h3>Samsung Galaxy A15</h3><div class="price">৳ ২২,০০০</div><a class="btn order" href="#">WhatsApp-এ অর্ডার</a></div></article>
+    <article class="product" data-category="phone" data-name="Redmi Note Series"><div class="pic">📲</div><div class="product-body"><div class="tag">SMARTPHONE</div><h3>Redmi Note Series</h3><div class="price">৳ ১৮,৫০০</div><a class="btn order" href="#">WhatsApp-এ অর্ডার</a></div></article>
+    <article class="product" data-category="phone" data-name="iPhone Series"><div class="pic">🍎</div><div class="product-body"><div class="tag">SMARTPHONE</div><h3>iPhone Series</h3><div class="price">দাম জানতে যোগাযোগ</div><a class="btn order" href="#">WhatsApp-এ অর্ডার</a></div></article>
+    <article class="product" data-category="accessory" data-name="Wireless Earbuds"><div class="pic">🎧</div><div class="product-body"><div class="tag">ACCESSORY</div><h3>Wireless Earbuds</h3><div class="price">৳ ১,২০০</div><a class="btn order" href="#">WhatsApp-এ অর্ডার</a></div></article>
+    <article class="product" data-category="accessory" data-name="Fast Charger"><div class="pic">🔌</div><div class="product-body"><div class="tag">ACCESSORY</div><h3>Fast Charger</h3><div class="price">৳ ৬৫০</div><a class="btn order" href="#">WhatsApp-এ অর্ডার</a></div></article>
+    <article class="product" data-category="accessory" data-name="Phone Cover"><div class="pic">🛡️</div><div class="product-body"><div class="tag">ACCESSORY</div><h3>Phone Cover</h3><div class="price">৳ ২৫০</div><a class="btn order" href="#">WhatsApp-এ অর্ডার</a></div></article>
+  </div><div class="empty" id="empty">কোনো প্রোডাক্ট পাওয়া যায়নি।</div>
+</div></section>
+<section id="why"><div class="wrap"><div class="section-head"><div><div class="eyebrow">WHY PHONE CITY</div><h2>কেন আমাদের বেছে নেবেন?</h2></div></div>
+  <div class="features"><div class="feature"><div class="icon">🤝</div><strong>বিশ্বস্ত সার্ভিস</strong><p>ক্রেতার সন্তুষ্টি ও ভালো ব্যবহার আমাদের অগ্রাধিকার।</p></div><div class="feature"><div class="icon">💸</div><strong>সাশ্রয়ী দাম</strong><p>আপনার বাজেট অনুযায়ী পণ্য বেছে নিতে সাহায্য করি।</p></div><div class="feature"><div class="icon">📦</div><strong>সহজ অর্ডার</strong><p>WhatsApp-এ যোগাযোগ করে পণ্যের বিস্তারিত জেনে নিন।</p></div></div>
+</div></section>
+<section id="contact"><div class="wrap"><div class="contact"><div><div class="eyebrow">LET'S TALK</div><h2>আপনার পছন্দের ফোনটি খুঁজছেন?</h2><p>দাম, স্টক বা অর্ডার সম্পর্কে জানতে আমাদের WhatsApp-এ মেসেজ দিন।<br><b>ফোন:</b> 01331742400 &nbsp; <b>ঠিকানা:</b> Shop 212, 3rd Floor, Abdul Mannan Sentu Market, Chapainawabganj Sadar</p></div><a class="btn" id="mainWhatsApp" href="#">WhatsApp-এ যোগাযোগ করুন ↗</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> PHONE CITY. All rights reserved.</span><span>Made with care for your business.</span></div></footer>
+<script>
+/* সেটআপ: নিচের নম্বরে আপনার WhatsApp নম্বর দিন। দেশের কোডসহ, + ছাড়া। যেমন বাংলাদেশ: 8801XXXXXXXXX */
+const WHATSAPP_NUMBER = "8801331742400";
+const shopName = "PHONE CITY";
+function waLink(message){return "https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message)}
+document.querySelectorAll(".order").forEach(a=>{const name=a.closest(".product").dataset.name;a.href=waLink("আমি "+shopName+" থেকে "+name+" অর্ডার করতে চাই। বিস্তারিত জানাবেন?");a.target="_blank";a.rel="noopener"});
+document.getElementById("mainWhatsApp").href=waLink("আসসালামু আলাইকুম, "+shopName+" সম্পর্কে জানতে চাই।");
+document.getElementById("mainWhatsApp").target="_blank";
+document.getElementById("year").textContent=new Date().getFullYear();
+const search=document.getElementById("search"),category=document.getElementById("category"),cards=[...document.querySelectorAll(".product")];
+function filter(){let q=search.value.toLowerCase(),c=category.value,shown=0;cards.forEach(card=>{let ok=card.dataset.name.toLowerCase().includes(q)&&(c==="all"||card.dataset.category===c);card.style.display=ok?"":"none";if(ok)shown++});document.getElementById("empty").style.display=shown?"none":"block"}
+search.addEventListener("input",filter);category.addEventListener("change",filter);
+</script>
+</body></html>
